@@ -1,0 +1,20 @@
+{
+  "name": "devin-ci-fix-demo",
+  "version": "1.0.0",
+  "description": "Demo repo for testing Devin's auto-fix CI GitHub Action",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --verbose",
+    "lint": "eslint src/ __tests__/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "typescript": "^5.3.0"
+  }
+}
