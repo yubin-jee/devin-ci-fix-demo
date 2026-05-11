@@ -8,7 +8,6 @@ function unique(arr) {
 
 /**
  * @param {number[]} arr
- * @param {number} size
  * @returns {number[][]}
  */
 function chunk(arr, size) {
